@@ -1,0 +1,3 @@
+[deps]
+BenchmarkTools = "6e4b80f9-dd63-53aa-95a3-0cdb28fa8baf"
+PyTesseractDecoder = "cb7393ab-d93b-4096-98de-53f8be4e08d3"
